@@ -1,0 +1,17 @@
+{
+  "name": "sql-double-entry-ledger-schema",
+  "displayName": "Immutable Double-Entry Accounting and Wallet Ledger Schema Design (Thiết kế Schema Sổ cái Kế toán Kép Bất biến và Ví Điện tử)",
+  "version": "1.0.0",
+  "author": {
+    "name": "Vietnam Enterprise Community Development Co., Ltd. (VBC)",
+    "url": "https://github.com/vbc-official"
+  },
+  "repository": "https://github.com/vbc-official/sql-double-entry-ledger-schema",
+  "homepage": "https://github.com/vbc-official",
+  "description": "Immutable Double-Entry Accounting and Wallet Ledger Schema Design | Thiết kế Schema Sổ cái Kế toán Kép Bất biến và Ví Điện tử - Thiết kế schema sổ cái kế toán kép chỉ thêm mới và luôn",
+  "logo": "assets/icon.svg",
+  "suggestedPrompts": [
+    "Apply sql-double-entry-ledger-schema (Thiết kế Schema Sổ cái Kế toán Kép Bất biến và Ví Điện tử) to my current task",
+    "Validate inputs and checklist for sql-double-entry-ledger-schema"
+  ]
+}
